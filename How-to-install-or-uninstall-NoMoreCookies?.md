@@ -1,4 +1,4 @@
-installing NoMoreCookies is really simple, altho you may get some errors but i will tell you how to fix all of them.
+installing NoMoreCookies is really simple, you can choose the option "4" to uninstall, and the rest of the option can be used to install different modes of NoMoreCookies. if you got any error, you can find see if it's [here](https://github.com/AdvDebug/NoMoreCookies/wiki/Common-Errors-with-NoMoreCookies).
 
 # explaining options
 
