@@ -11,14 +11,3 @@ the option number 1 only hooks non-signed and non-services processes in your sys
 the option number 2 also only hooks non-signed and non-services processes but it provides anti-tamper and anti-unhooking protection but as the option number 1 it doesn't protect against stealers that uses process injection but it provides a good balance of protection and usability.
 
 the option number 3 hooks signed and non-signed processes (but it still doesn't hook services to avoid any possible BSODs) and it provides anti-tamper and anti-unhooking protection in addition that it also protects against stealers that uses process injection, but note that this option may break some programs in your system.
-
-# Errors and how to solve them
-
-<details>
-<summary>i tried installing NoMoreCookies but it said the Service/File already exists, what should i do?</summary>
-<p>
-
-> when you get an error like that then you probably installed NoMoreCookies before and tried updating to another version and NoMoreCookies couldn't replace the files by itself. you can simply delete remove NoMoreCookies Service or Remove NoMoreCookies Dll from AppInit_DLLs reg key and then reboot the system then you should be able to delete them then try installing it again and it should work.
-
-</p>
-</details>
