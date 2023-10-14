@@ -16,5 +16,9 @@ the option number 3 hooks signed and non-signed processes (but it still doesn't 
 
 <details>
 <summary>i tried installing NoMoreCookies but it said the Service/File already exists, what should i do?</summary>
+<p>
+
 > when you get an error like that then you probably installed NoMoreCookies before and tried updating to another version and NoMoreCookies couldn't replace the files by itself. you can simply delete remove NoMoreCookies Service or Remove NoMoreCookies Dll from AppInit_DLLs reg key and then reboot the system then you should be able to delete them then try installing it again and it should work.
+
+</p>
 </details>
