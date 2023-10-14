@@ -15,7 +15,7 @@ maybe when you used NoMoreCookies you encountered errors, so here we gathered th
 <summary>i tried uninstalling NoMoreCookies but got access denied, what should i do?</summary>
 <p>
 
-> when you get an error like that then NoMoreCookies probably didn't identify the Installer as the official Installer, that could be because you updated to a new version and the new installer is modified so the NoMoreCookies "injected dll" couldn't identify it, in that case you go back to the previous installer (the installer you used to install the current version you have) and uninstall it from there, or you can go into safe mode and remove NoMoreCookies Dlls from AppInit_DLLs and try again.
+> when you get an error like that then NoMoreCookies probably didn't identify the Installer as the official Installer so it prevented the installer from tampering with it, that could be because you updated to a new version and the new installer is modified so the NoMoreCookies "injected dll" couldn't identify it, in that case you go back to the previous installer (the installer you used to install the current version you have) and uninstall it from there, or you can go into safe mode and remove NoMoreCookies Dlls from AppInit_DLLs and try again.
 
 </p>
 </details>
