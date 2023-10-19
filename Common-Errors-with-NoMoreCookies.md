@@ -30,7 +30,7 @@ maybe when you used NoMoreCookies you encountered errors, so here we gathered th
 </details>
 
 <details>
-<summary>my pc crashed when installing NoMoreCookies, what should i do?</summary>
+<summary>my pc crashed after installing NoMoreCookies, what should i do?</summary>
 <p>
 
 > if that happened then probably a stealer tried to steal your data and it's process was marked as critical and when NoMoreCookies prevented access to the browser files then it crashed, but it could also be a service that didn't respond well to NoMoreCookies injecting itself into it.
