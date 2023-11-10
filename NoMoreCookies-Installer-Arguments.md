@@ -12,4 +12,12 @@ as of NoMoreCookies update version 2.3 the installer started accepting arguments
 
 * To show the browsers detection view in the startup of the installer: --show-browsers
 
+Examples:
+
+* NoMoreCookiesInstaller.exe --direct-install=NormalMode --ignore-updates --no-output
+
+* NoMoreCookiesInstaller.exe --ignore-updates --no-warnings
+
+* NoMoreCookiesInstaller.exe --show-browsers
+
 there's also another option which is not officially enabled which is "--direct-uninstall" which does exactly as suggested and can be enabled only if you edited the source code for obvious security reasons.
